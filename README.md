@@ -107,10 +107,10 @@
 
 <div align="center">
   <a href="https://github.com/afrizz19">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=afrizz19&show_icons=true&count_private=true&title_color=6366f1&text_color=ffffff&icon_color=6366f1&bg_color=000000&hide_border=true" alt="afrizz19's GitHub stats" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=afrizz19&show_icons=true&count_private=true&title_color=6366f1&text_color=ffffff&icon_color=6366f1&bg_color=000000&hide_border=true" alt="afrizz19's GitHub stats" />
   </a>
   <a href="https://github.com/afrizz19">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=afrizz19&layout=compact&langs_count=8&title_color=6366f1&text_color=ffffff&icon_color=6366f1&bg_color=000000&hide_border=true" alt="afrizz19's top languages" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=afrizz19&layout=compact&langs_count=8&title_color=6366f1&text_color=ffffff&icon_color=6366f1&bg_color=000000&hide_border=true" alt="afrizz19's top languages" />
   </a>
 </div>
 
