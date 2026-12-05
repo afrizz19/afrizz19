@@ -100,8 +100,6 @@
 | [**Lyrics On Wallpaper**](https://github.com/afrizz19/Lyrics-On-Wallpaper) | Windows desktop app overlaying live synchronized song lyrics onto your wallpaper | `TypeScript` · `Electron` · `WebSockets` |
 | [**Money Tracker**](https://github.com/afrizz19/money-tracker) | Full-stack personal finance tracker with a containerized MySQL database | `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `MySQL` · `Docker` |
 | [**Portfolio**](https://github.com/afrizz19/portfolio) | Animated developer portfolio deployed with Docker and Nginx | `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `GSAP` · `Docker` · `Nginx` |
-| [**MALAZ-BOTT**](https://github.com/afrizz19/MALAZ-BOTT) | Discord music bot with Spotify & YouTube autoplay integration | `JavaScript` · `Node.js` · `discord.js` · `Docker` |
-| [**LyricsMusicAM**](https://github.com/afrizz19/LyricsMusicAM) | Alight Motion XML lyrics & subtitle generator powered by Whisper | `Python` · `Whisper` |
 
 ---
 
